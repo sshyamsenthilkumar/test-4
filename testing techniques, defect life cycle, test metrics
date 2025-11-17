@@ -1,0 +1,89 @@
+            TEST 4
+
+1. Explain about Experience based testing techniques
+    * ERROR GESSING
+    * Exploratory testing
+    * Checklist based testing 
+    * attract testing.
+
+    1,ERROR GESSING: 
+        1. Limited Documentation:
+               When requirements are incomplete or unclear.
+        2. Time Constraints:
+               Quick, checks when time is limited.
+        3. Exploratory Testing:
+               Part of UNWATED testing.
+        4. High-Risk Areas:
+              Focus on parts of the app with past issues or complexity .
+
+   2, exploratory testing:
+        * early correction.
+        * Limited documentation. 
+        * Time Constraints
+        * High-Risk Areas
+        * After Scripted Testing
+
+   3, check list based testing:
+        This technique involves using before defined checklists,
+      derived from past projects to the industry  best practices, to guide the testing process.
+ 
+   4, attract testing:
+          This technique relies on the tester's understanding of security principles or to do the system to provide invalid inputs.
+
+
+2, Explain about Defect Life Cycle ?
+       the journey of the defect cycle .
+
+          * new, assigned, open, fixed, pending retest, retest, reopen, verified, closed.
+
+     * new :
+          the new project to open .
+
+     * assigned :
+          how to do work to assigned .
+     
+     * open:
+          the project document to open .
+
+     * fixed :
+          the document code to check and fixing.
+   
+     * pending retest :
+          any pending testing so i can test this pending retest.
+
+     * retest :
+          the defect search this unit go the reopen process .
+
+     * reopen :
+          the unit are reprocessing so can move reopen stage .
+
+     * verified :
+          one product defect are correctly this product go to verified .
+
+     * closed :
+          this process always completed go to out stage .
+
+
+3, Explain about Test Metrics ?
+
+      * Test Metrics are quantitative measures used to evaluate the progress, quality, and effectiveness of testing activities in a software project.
+      *  Metrics like these aid in identifying risks, improving processes, and communicating status to stakeholders.
+
+    types of test metrics:
+         project testing.
+         process testing.
+         product testing.
+
+      1, project testing: 
+           * Project Metrics are used to assess a project's overall quality. It is used to estimate a project's resources and deliverables,
+   as well as to determine costs, productivity, and flaws.           
+           * It is a critical phase in the project lifecycle identify defects, verify functionality, before deployment.
+
+      2, process testing :
+          * These features are critical to the SDLC process's improvement and maintenance.
+          * It is commonly used in software development and quality assurance to test end-to-end scenarios,
+      especially integrations, or user interactions.
+      
+      3, product testing: 
+          * the product size, design, performance , quality, that also correct this product metrics.
+          * Developers can improve the quality of their software development by utilizing these features.
